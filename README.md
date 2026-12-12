@@ -1,4 +1,4 @@
-# Control PI de Torque con ESP32 (MicroPython)
+# Control PI de Torque con ESP32 
 
 Sistema de control de corriente/torque en lazo cerrado para motor DC utilizando un ESP32 con MicroPython, driver de potencia (tipo BTS7960/IBT-2), encoder incremental, sensor de inicio (homing) infrarrojo y sensor de corriente ACS712.
 
